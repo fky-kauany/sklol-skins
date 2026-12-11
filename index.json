@@ -2721,7 +2721,7 @@
 			"patch": "16.21",
 			"publishedAt": "2026-10-27",
 			"updatedAt": "2026-10-27",
-			"downloads": 6,
+			"downloads": 7,
 			"thumb": "skins/lola-bunny-aurora/thumb.webp?v=b23a96a3",
 			"file": {
 				"version": 1,
@@ -3534,7 +3534,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-18",
-			"downloads": 14,
+			"downloads": 16,
 			"thumb": "skins/a2-katarina-sfw-clothed-and-unclothed-waist/thumb.webp?v=3e1cf035",
 			"file": {
 				"version": 1,
@@ -6093,7 +6093,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-28",
-			"downloads": 27,
+			"downloads": 28,
 			"thumb": "skins/black-and-white-dark-cosmic-lux/thumb.webp?v=a370b9d3",
 			"file": {
 				"version": 1,
@@ -6191,7 +6191,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-18",
-			"downloads": 24,
+			"downloads": 28,
 			"thumb": "skins/black-white-dragon-talon/thumb.webp?v=c4ef6447",
 			"file": {
 				"version": 1,
@@ -8316,7 +8316,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-27",
-			"downloads": 16,
+			"downloads": 17,
 			"thumb": "skins/coven-qiyana-asu/thumb.webp?v=48984006",
 			"file": {
 				"version": 1,
@@ -10695,7 +10695,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 2,
+			"downloads": 4,
 			"thumb": "skins/eclipse-locke/thumb.webp?v=52613dfc",
 			"file": {
 				"version": 1,
@@ -11038,7 +11038,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 3,
+			"downloads": 4,
 			"thumb": "skins/esdeath-yunara/thumb.webp?v=679a05aa",
 			"file": {
 				"version": 1,
@@ -15550,7 +15550,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 23,
+			"downloads": 24,
 			"thumb": "skins/hollow-ichigo-master-yi-classic/thumb.webp?v=0f90417e",
 			"file": {
 				"version": 1,
@@ -21806,7 +21806,7 @@
 			"patch": "16.22",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-11-06",
-			"downloads": 18,
+			"downloads": 20,
 			"thumb": "skins/madara-zed/thumb.webp?v=eeb6a7d9",
 			"file": {
 				"version": 2,
@@ -21956,7 +21956,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 1,
+			"downloads": 2,
 			"thumb": "skins/makima-aurora/thumb.webp?v=5e9cc375",
 			"file": {
 				"version": 1,
@@ -22203,7 +22203,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 12,
+			"downloads": 13,
 			"thumb": "skins/master-yi-infiltrator-yi/thumb.webp?v=ac14790e",
 			"file": {
 				"version": 1,
@@ -22226,7 +22226,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 26,
+			"downloads": 28,
 			"thumb": "skins/master-yi-inkshadow-prestige/thumb.webp?v=9d9e86c7",
 			"file": {
 				"version": 1,
@@ -22249,7 +22249,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 11,
+			"downloads": 12,
 			"thumb": "skins/master-yi-inkshadow-yi-black-gold/thumb.webp?v=d668ac4d",
 			"file": {
 				"version": 1,
@@ -22272,7 +22272,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-17",
-			"downloads": 36,
+			"downloads": 40,
 			"thumb": "skins/master-yi-l9-inkshadow-yi/thumb.webp?v=5ec1e987",
 			"file": {
 				"version": 1,
@@ -22367,7 +22367,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-17",
-			"downloads": 29,
+			"downloads": 31,
 			"thumb": "skins/master-yi-tempest-sword/thumb.webp?v=984f16c4",
 			"file": {
 				"version": 1,
@@ -24400,7 +24400,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 22,
+			"downloads": 24,
 			"thumb": "skins/mugetsu-yone/thumb.webp?v=e4f3a080",
 			"file": {
 				"version": 1,
@@ -25678,7 +25678,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-11-06",
-			"downloads": 16,
+			"downloads": 17,
 			"thumb": "skins/omen-zed/thumb.webp?v=e4ff30f4",
 			"file": {
 				"version": 1,
@@ -28736,7 +28736,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 5,
+			"downloads": 6,
 			"thumb": "skins/rengar-corinthias/thumb.webp?v=7bd3f834",
 			"file": {
 				"version": 1,
@@ -28759,7 +28759,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 1,
+			"downloads": 2,
 			"thumb": "skins/rengar-furia/thumb.webp?v=415625ce",
 			"file": {
 				"version": 1,
@@ -30550,7 +30550,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 3,
+			"downloads": 4,
 			"thumb": "skins/shadow-from-eits-as-talon/thumb.webp?v=7de69087",
 			"file": {
 				"version": 1,
@@ -34731,7 +34731,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-27",
-			"downloads": 10,
+			"downloads": 12,
 			"thumb": "skins/void-magister-high-noon-locke/thumb.webp?v=736fedd2",
 			"file": {
 				"version": 1,
@@ -36827,7 +36827,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 1,
+			"downloads": 2,
 			"thumb": "skins/yuumi-yunara/thumb.webp?v=b27a3008",
 			"file": {
 				"version": 1,
@@ -37417,7 +37417,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-13",
 			"updatedAt": "2026-10-13",
-			"downloads": 1,
+			"downloads": 2,
 			"thumb": "skins/goth-akali/thumb.webp?v=9a7307d2",
 			"file": {
 				"version": 1,
@@ -38003,7 +38003,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-13",
 			"updatedAt": "2026-10-13",
-			"downloads": 1,
+			"downloads": 2,
 			"thumb": "skins/gwen-ruby-hoshino/thumb.webp?v=63230906",
 			"file": {
 				"version": 1,
@@ -38763,7 +38763,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-13",
 			"updatedAt": "2026-10-13",
-			"downloads": 1,
+			"downloads": 2,
 			"thumb": "skins/hi-love-elf-elysia-talon/thumb.webp?v=6818d771",
 			"file": {
 				"version": 1,
@@ -39199,7 +39199,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-13",
 			"updatedAt": "2026-10-13",
-			"downloads": 1,
+			"downloads": 2,
 			"thumb": "skins/hsr-saber-artoria-talon/thumb.webp?v=ad5514c4",
 			"file": {
 				"version": 1,
@@ -41888,7 +41888,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-13",
 			"updatedAt": "2026-10-13",
-			"downloads": 7,
+			"downloads": 8,
 			"thumb": "skins/kassadin-l9-boss/thumb.webp?v=cbbd8548",
 			"file": {
 				"version": 1,
@@ -42682,7 +42682,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-13",
 			"updatedAt": "2026-10-13",
-			"downloads": 2,
+			"downloads": 3,
 			"thumb": "skins/kirito-yone/thumb.webp?v=3ff2b258",
 			"file": {
 				"version": 1,
@@ -44412,7 +44412,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-13",
 			"updatedAt": "2026-10-27",
-			"downloads": 5,
+			"downloads": 8,
 			"thumb": "skins/mafia-zeri/thumb.webp?v=54d22e53",
 			"file": {
 				"version": 1,
@@ -45742,7 +45742,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-13",
 			"updatedAt": "2026-10-13",
-			"downloads": 15,
+			"downloads": 16,
 			"thumb": "skins/mew-yuumi/thumb.webp?v=7c950289",
 			"file": {
 				"version": 1,
@@ -49180,7 +49180,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-13",
 			"updatedAt": "2026-10-13",
-			"downloads": 5,
+			"downloads": 8,
 			"thumb": "skins/raiden-shogun-talon/thumb.webp?v=47a57bb0",
 			"file": {
 				"version": 1,
@@ -49948,7 +49948,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-13",
 			"updatedAt": "2026-10-13",
-			"downloads": 2,
+			"downloads": 3,
 			"thumb": "skins/riven-tohka/thumb.webp?v=2f8a3b6b",
 			"file": {
 				"version": 1,
@@ -50331,7 +50331,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-13",
 			"updatedAt": "2026-10-13",
-			"downloads": 1,
+			"downloads": 3,
 			"thumb": "skins/saber-artoria-alter-talon/thumb.webp?v=c968873a",
 			"file": {
 				"version": 1,
@@ -59459,7 +59459,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-13",
 			"updatedAt": "2026-10-13",
-			"downloads": 5,
+			"downloads": 6,
 			"thumb": "skins/yunara-lebron-james/thumb.webp?v=d757df1c",
 			"file": {
 				"version": 1,
@@ -59720,7 +59720,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-13",
 			"updatedAt": "2026-10-13",
-			"downloads": 8,
+			"downloads": 9,
 			"thumb": "skins/zaahen-shadow/thumb.webp?v=33bc2ada",
 			"file": {
 				"version": 1,
@@ -60054,7 +60054,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-13",
 			"updatedAt": "2026-10-13",
-			"downloads": 1,
+			"downloads": 2,
 			"thumb": "skins/zenitsu-talon/thumb.webp?v=34ef1a3a",
 			"file": {
 				"version": 1,
@@ -61046,7 +61046,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-12",
 			"updatedAt": "2026-10-12",
-			"downloads": 2,
+			"downloads": 3,
 			"thumb": "skins/ahri-yumeko/thumb.webp?v=c7402685",
 			"file": {
 				"version": 1,
@@ -64310,7 +64310,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-12",
 			"updatedAt": "2026-10-12",
-			"downloads": 2,
+			"downloads": 3,
 			"thumb": "skins/blood-moon-galaxy-slayer-zed/thumb.webp?v=3e75308f",
 			"file": {
 				"version": 1,
@@ -66826,7 +66826,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-12",
 			"updatedAt": "2026-10-12",
-			"downloads": 1,
+			"downloads": 2,
 			"thumb": "skins/cosmic-astral-galaxy-slayer-zed/thumb.webp?v=562b8828",
 			"file": {
 				"version": 1,
@@ -67332,7 +67332,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-12",
 			"updatedAt": "2026-10-12",
-			"downloads": 7,
+			"downloads": 8,
 			"thumb": "skins/dagger-of-the-dragon-rengar-rebirth/thumb.webp?v=33ddc19f",
 			"file": {
 				"version": 1,
@@ -67737,7 +67737,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-12",
 			"updatedAt": "2026-10-18",
-			"downloads": 23,
+			"downloads": 24,
 			"thumb": "skins/dart-monkey-teemo/thumb.webp?v=3eea75dc",
 			"file": {
 				"version": 1,
@@ -68476,7 +68476,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-12",
 			"updatedAt": "2026-10-12",
-			"downloads": 7,
+			"downloads": 8,
 			"thumb": "skins/demon-of-lightning-talon/thumb.webp?v=dc8eb81d",
 			"file": {
 				"version": 1,
@@ -68526,7 +68526,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-12",
 			"updatedAt": "2026-10-12",
-			"downloads": 1,
+			"downloads": 2,
 			"thumb": "skins/demon-rengar/thumb.webp?v=53ec0476",
 			"file": {
 				"version": 1,
@@ -70853,7 +70853,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-12",
 			"updatedAt": "2026-10-12",
-			"downloads": 4,
+			"downloads": 5,
 			"thumb": "skins/frostblade-talon-enduring-sword-talon/thumb.webp?v=677aa78d",
 			"file": {
 				"version": 1,
@@ -71571,7 +71571,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-12",
 			"updatedAt": "2026-10-17",
-			"downloads": 29,
+			"downloads": 30,
 			"thumb": "skins/ghostface-master-yi/thumb.webp?v=532d67c4",
 			"file": {
 				"version": 1,
