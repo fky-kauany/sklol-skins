@@ -1,6 +1,6 @@
 {
 	"schema": 1,
-	"generatedAt": "2026-12-25T19:16:02.326Z",
+	"generatedAt": "2026-12-25T20:11:28.074Z",
 	"creators": {
 		"12371234asd": {
 			"name": "12371234asd",
@@ -2116,12 +2116,12 @@
 			"publishedAt": "2026-12-25",
 			"updatedAt": "2026-12-25",
 			"downloads": 1,
-			"thumb": "skins/corporate-draven/thumb.webp?v=8db7592b",
+			"thumb": "skins/corporate-draven/thumb.webp?v=a851ab31",
 			"file": {
-				"version": 2,
-				"asset": "corporate-draven-v2.fantome",
-				"size": 3474436,
-				"sha256": "6010a323051b079ba296144b5d2c290ea9111847718cc2a3254c7d1fc1f18494"
+				"version": 3,
+				"asset": "corporate-draven-v3.fantome",
+				"size": 3266447,
+				"sha256": "6b271cf5a8c36cf0ca29e50a1eb7913f5bc5a6a523601e690f0245191d730f3e"
 			},
 			"chromas": []
 		},
