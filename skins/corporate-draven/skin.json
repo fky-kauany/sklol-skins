@@ -14,12 +14,12 @@
 	"patch": "16.24",
 	"publishedAt": "2026-12-25",
 	"updatedAt": "2026-12-25",
-	"thumb": "skins/corporate-draven/thumb.webp?v=26586628",
+	"thumb": "skins/corporate-draven/thumb.webp?v=8db7592b",
 	"file": {
-		"version": 1,
-		"asset": "corporate-draven-v1.fantome",
-		"size": 2927902,
-		"sha256": "51fb14d04038a9d38226cfeba239f52ca9fc6bba8efa625937120860919dbede"
+		"version": 2,
+		"asset": "corporate-draven-v2.fantome",
+		"size": 3474436,
+		"sha256": "6010a323051b079ba296144b5d2c290ea9111847718cc2a3254c7d1fc1f18494"
 	},
 	"chromas": []
 }
