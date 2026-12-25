@@ -1,0 +1,25 @@
+{
+	"id": "corporate-draven",
+	"name": "Corporate Draven",
+	"champion": 119,
+	"base": 0,
+	"creator": "sklol",
+	"description": "Draven in Corporate Mundo's suit, with briefcases instead of axes.\n\n- The briefcase spins in his hand while Q is active\n- W turns him dark with a neon outline, soft smoke and a trail of bills\n- Neon briefcases on the ultimate\n- Custom recall\n- He leaves the base driving Mundo's red convertible",
+	"parts": [
+		"model",
+		"textures",
+		"vfx",
+		"animations"
+	],
+	"patch": "16.24",
+	"publishedAt": "2026-12-25",
+	"updatedAt": "2026-12-25",
+	"thumb": "skins/corporate-draven/thumb.webp?v=26586628",
+	"file": {
+		"version": 1,
+		"asset": "corporate-draven-v1.fantome",
+		"size": 2927902,
+		"sha256": "51fb14d04038a9d38226cfeba239f52ca9fc6bba8efa625937120860919dbede"
+	},
+	"chromas": []
+}

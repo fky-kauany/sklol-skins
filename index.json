@@ -1,6 +1,6 @@
 {
 	"schema": 1,
-	"generatedAt": "2026-10-27T04:35:11.055Z",
+	"generatedAt": "2026-12-25T18:39:31.011Z",
 	"creators": {
 		"12371234asd": {
 			"name": "12371234asd",
@@ -1708,6 +1708,10 @@
 			"bio": "Hello! I'm a youtuber and a beggining modder of league of legends, especifically Skarner!\n\n my channel:\nhttps://www.youtube.com/@SkarnerCientista",
 			"links": {}
 		},
+		"sklol": {
+			"name": "SkLoL",
+			"links": {}
+		},
 		"sluucke": {
 			"name": "Sluucke",
 			"links": {}
@@ -2096,6 +2100,31 @@
 		}
 	},
 	"skins": [
+		{
+			"id": "corporate-draven",
+			"name": "Corporate Draven",
+			"champion": 119,
+			"base": 0,
+			"creator": "sklol",
+			"parts": [
+				"model",
+				"textures",
+				"vfx",
+				"animations"
+			],
+			"patch": "16.24",
+			"publishedAt": "2026-12-25",
+			"updatedAt": "2026-12-25",
+			"downloads": 0,
+			"thumb": "skins/corporate-draven/thumb.webp?v=26586628",
+			"file": {
+				"version": 1,
+				"asset": "corporate-draven-v1.fantome",
+				"size": 2927902,
+				"sha256": "51fb14d04038a9d38226cfeba239f52ca9fc6bba8efa625937120860919dbede"
+			},
+			"chromas": []
+		},
 		{
 			"id": "akali-chica-ava-reyes",
 			"name": "Akali Chica Ava Reyes",
