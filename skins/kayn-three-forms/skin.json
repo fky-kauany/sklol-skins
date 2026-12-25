@@ -1,0 +1,27 @@
+{
+	"id": "kayn-three-forms",
+	"name": "Kayn Three Forms",
+	"champion": 141,
+	"base": 0,
+	"creator": "sklol",
+	"description": "Three Kayn skins in one, a different one for each form.\n\n- Human form: Snow Moon Kayn\n- Shadow Assassin (blue): Odyssey Kayn\n- Rhaast (red): HEARTSTEEL Kayn\n\nEach form has its own model, animations, skill effects, recall, icons and sound effects. Voice lines are the base Kayn's.",
+	"parts": [
+		"model",
+		"textures",
+		"vfx",
+		"animations",
+		"sounds",
+		"icons"
+	],
+	"patch": "16.24",
+	"publishedAt": "2026-12-25",
+	"updatedAt": "2026-12-25",
+	"thumb": "skins/kayn-three-forms/thumb.webp?v=bb92dc01",
+	"file": {
+		"version": 1,
+		"asset": "kayn-three-forms-v1.fantome",
+		"size": 3789895,
+		"sha256": "011cc79b3ee2d548205c4177d8dc9e5cfc8813afb8371194582154484370a576"
+	},
+	"chromas": []
+}
