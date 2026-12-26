@@ -2115,7 +2115,7 @@
 			"patch": "16.24",
 			"publishedAt": "2026-12-25",
 			"updatedAt": "2026-12-25",
-			"downloads": 6,
+			"downloads": 7,
 			"thumb": "skins/corporate-draven/thumb.webp?v=a851ab31",
 			"file": {
 				"version": 3,
@@ -2849,7 +2849,7 @@
 			"patch": "16.21",
 			"publishedAt": "2026-10-27",
 			"updatedAt": "2026-10-27",
-			"downloads": 9,
+			"downloads": 10,
 			"thumb": "skins/makoto-yuki-master-yi/thumb.webp?v=02c962d1",
 			"file": {
 				"version": 1,
@@ -6247,7 +6247,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-12-25",
-			"downloads": 55,
+			"downloads": 57,
 			"thumb": "skins/black-white-dragon-talon/thumb.webp?v=162ef96a",
 			"file": {
 				"version": 1,
@@ -22328,7 +22328,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-17",
-			"downloads": 64,
+			"downloads": 65,
 			"thumb": "skins/master-yi-l9-inkshadow-yi/thumb.webp?v=5ec1e987",
 			"file": {
 				"version": 1,
@@ -61662,7 +61662,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-12",
 			"updatedAt": "2026-10-12",
-			"downloads": 3,
+			"downloads": 4,
 			"thumb": "skins/alex-mercer-talon/thumb.webp?v=2e5ff273",
 			"file": {
 				"version": 1,
